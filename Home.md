@@ -25,7 +25,7 @@ Recomendamos a inclusão da política de privacidade em uma seção facilmente v
 Encorajamos contribuições para aprimorar o modelo de política de privacidade, seja atualizando o texto para refletir mudanças nas leis de privacidade ou adicionando novas cláusulas que possam ser relevantes para projetos específicos. Se você tem sugestões ou melhorias, por favor, sinta-se à vontade para abrir um issue ou submeter um pull request.
 
 ## Licença
-Este projeto é disponibilizado sob a [Apache-2.0 license] - consulte o arquivo LICENSE.md para detalhes.
+Este projeto é disponibilizado sob a Apache-2.0 license - consulte o arquivo LICENSE.md para detalhes.
 
 ## Contato
 
